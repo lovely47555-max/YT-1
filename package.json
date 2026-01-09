@@ -1,0 +1,7 @@
+{
+  "name": "yt-live",
+  "version": "1.0.0",
+  "scripts": { "start": "node index.js" },
+  "dependencies": { "fluent-ffmpeg": "^2.1.2" }
+}
+
